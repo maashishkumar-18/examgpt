@@ -1,0 +1,6 @@
+# Revision Session Configuration
+default_pack_size: "30min"
+max_flashcards_per_pack: 20
+max_keywords_per_pack: 30
+include_exam_tips: true
+prioritize_weak_topics: true

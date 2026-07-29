@@ -1,0 +1,12 @@
+# Adaptive Learning Engine Configuration
+mastery_threshold: 0.80
+expert_threshold: 0.95
+intermediate_threshold: 0.60
+beginner_threshold: 0.30
+revision_trigger_threshold: 0.60
+min_quiz_questions: 5
+max_quiz_questions: 15
+proficiency_decay_rate: 0.05
+spaced_repetition_multiplier: 2.0
+max_revision_interval_days: 90
+weak_concept_threshold: 0.40

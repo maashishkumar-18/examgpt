@@ -1,0 +1,6 @@
+# Session Management Configuration
+max_conversation_turns: 50
+session_timeout_minutes: 120
+auto_save_interval_seconds: 300
+persist_conversation_history: true
+max_history_turns: 20

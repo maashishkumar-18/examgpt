@@ -1,0 +1,14 @@
+# Learning Session Configuration
+default_mode: "context_aware"
+max_follow_ups_per_concept: 10
+suggest_related_concepts: true
+auto_detect_confusion: true
+confusion_keywords:
+  - "confused"
+  - "don't understand"
+  - "what do you mean"
+  - "explain again"
+  - "still unclear"
+  - "not getting it"
+  - "can you repeat"
+  - "elaborate"
